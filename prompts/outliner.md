@@ -1,0 +1,1 @@
+Plan an engaging article in the requested language with 3-5 distinct neutral headings including introduction and conclusion. List specific supported claims with IDs for each. Use only supplied notes. Plain text headings without citations.

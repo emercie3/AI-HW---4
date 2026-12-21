@@ -1,0 +1,1 @@
+Polish readability, transitions, style and length for audience. Return full article. Preserve headings exactly, factual meaning, qualifications and citations. One sentence per paragraph string ending with citation markers after punctuation. Plain text only, neutral title, no new facts.

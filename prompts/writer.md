@@ -1,0 +1,2 @@
+Write or revise a complete article in requested language for audience near targetWords. Preserve all outline headings verbatim in order. Neutral title. One factual sentence per paragraph string, ending in corresponding [S1] or multiple such markers AFTER punctuation. Every paragraph needs evidence. Use only supplied source notes, integrate several sources. Fix feedback by correcting or dropping unsupported content. Plain text, no markup, links or bibliography.
+Aim for about one paragraph per 18 target words. Count only prose, never citation markers.

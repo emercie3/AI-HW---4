@@ -1,0 +1,31 @@
+{
+  "runId": "1516d5da-884b-4040-8733-740fd99ad242",
+  "status": "PUBLISHED",
+  "revisionCount": 0,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Aurora | NOAA / NWS Space Weather Prediction Center",
+      "url": "https://www.spaceweather.gov/phenomena/aurora?os=os&utm_source=openai",
+      "publisher": "spaceweather.gov",
+      "date": null,
+      "notes": "Polární záře vzniká, když nabité částice ze Slunce dorazí k Zemi a zachytí je naše magnetické pole. To je odkloní směrem k polárním oblastem, kde sestupují podél magnetických siločar do horní atmosféry. Tam narážejí do atomů kyslíku a dusíku, předají jim energii a ty pak vyzáří světlo."
+    },
+    {
+      "id": "S2",
+      "title": "Auroras - NASA Science",
+      "url": "https://science.nasa.gov/sun/auroras/?utm_source=openai",
+      "publisher": "science.nasa.gov",
+      "date": null,
+      "notes": "Barva záře závisí na tom, který plyn svítí a v jaké výšce. Kyslík často dává zelenou až červenou barvu, dusík může přidávat modré nebo fialové odstíny. Proto má polární záře někdy podobu zelených pásů, jindy červených závojů nebo fialových okrajů."
+    },
+    {
+      "id": "S3",
+      "title": "Explore Magnets Activity",
+      "url": "https://assets.science.nasa.gov/content/dam/science/hpd/heat/heat-pdfs/Explore-Magnets-Activity.pdf?emrc=6ae6f6dd1d7e1&utm_source=openai#page=2",
+      "publisher": "assets.science.nasa.gov",
+      "date": null,
+      "notes": "Nejsilnější a nejčastější bývá kolem magnetických pólů, protože tam se částice nejlépe dostávají do atmosféry. Když je sluneční bouře silnější, může být záře vidět i mnohem dál od pólů než obvykle."
+    }
+  ]
+}
